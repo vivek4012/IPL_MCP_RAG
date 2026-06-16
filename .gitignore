@@ -1,0 +1,12 @@
+ipl_commentary/
+setup_vectors.sql
+.DS_Store
+
+# Environment files
+mcp_client/.env
+ipl-mcp/.env
+UI/.env
+UI/.env.local
+UI/.env*.local
+scrape/venv
+scrape/__pycache__

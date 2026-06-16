@@ -1,0 +1,9 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+openai>=1.30.0
+mcp>=1.0.0
+sse-starlette>=1.8.0
+python-dotenv
+numpy
+asyncpg>=0.29.0
+langsmith>=0.2.0
